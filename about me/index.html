@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>😛 | My Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background:
+                radial-gradient(circle at top left, #252525, transparent 40%),
+                radial-gradient(circle at bottom right, #151515, transparent 40%),
+                #080808;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Background glow */
+        body::before {
+            content: "";
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: #ffffff;
+            opacity: 0.025;
+            filter: blur(120px);
+            border-radius: 50%;
+            top: -150px;
+            left: -150px;
+            pointer-events: none;
+        }
+
+        .card {
+            width: 90%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 25px;
+            background: rgba(20, 20, 20, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(20px);
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pfp {
+            width: 145px;
+            height: 145px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+
+        .username {
+            color: #888;
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .about {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.035);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 18px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+
+        .about h2 {
+            font-size: 20px;
+            margin-bottom: 18px;
+        }
+
+        .info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 0;
+            color: #ddd;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .info:last-child {
+            border-bottom: none;
+        }
+
+        .emoji {
+            width: 30px;
+            font-size: 20px;
+        }
+
+        .role {
+            font-weight: bold;
+            color: white;
+        }
+
+        .description {
+            color: #999;
+            font-size: 14px;
+        }
+
+        .music {
+            background: rgba(255, 255, 255, 0.035);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 18px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .music-title {
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        audio {
+            width: 100%;
+            height: 42px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #666;
+            font-size: 13px;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: 5px;
+            color: #888;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #55ff77;
+            box-shadow: 0 0 10px #55ff77;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .pfp {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- PROFILE PICTURE -->
+        <img src="pfp.png" class="pfp" alt="My Profile Picture">
+
+        <h1>😛</h1>
+        <div class="username">@itz_phizzy</div>
+
+        <!-- ABOUT ME -->
+        <div class="about">
+            <h2>About Me</h2>
+
+            <div class="info">
+                <div class="emoji">🛠️</div>
+                <div>
+                    <div class="role">Staff & Developer</div>
+                    <div class="description">Reclora</div>
+                </div>
+            </div>
+
+ <div class="info">
+                <div class="emoji">😛</div>
+                <div>
+                    <div class="role">hobby
+                    <div class="description">coding making games ebikes </div>
+                </div>
+            </div>
+
+            <div class="info">
+                <div class="emoji">🎮</div>
+                <div>
+                    <div class="role">Play Tester</div>
+                    <div class="description">RoomZero</div>
+                </div>
+            </div>
+
+            <div class="info">
+                <div class="emoji">🧪</div>
+                <div>
+                    <div class="role">Beta Tester</div>
+                    <div class="description">Los Monos</div>
+                </div>
+            </div>
+
+            <div class="info">
+                <div class="emoji">🚲</div>
+                <div>
+                    <div class="role">I like e-bikes</div>
+                    <div class="description">Electric bikes are awesome.</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MUSIC -->
+           <!-- MUSIC -->
+<div class="music">
+    <div class="music-title">🎵 Now Playing</div>
+
+    <audio controls loop>
+        <source src="60. OOBE.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</div>
+        <div class="footer">
+            <div class="status">
+                <span class="dot"></span>
+                Online
+            </div>
+
+            <br>
+
+            Made with HTML & CSS
+        </div>
+
+    </div>
+
+</body>
+</html>
